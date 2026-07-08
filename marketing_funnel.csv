@@ -1,0 +1,5001 @@
+Channel,Visited,SignedUp,Activated,Paid,Retained
+Email,1,True,True,False,False
+Social Media,1,False,False,False,False
+Referral,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,True,True,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,True,True,True,True
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,True,True,False,False
+Email,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Email,1,False,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,True,True,False
+Social Media,1,True,True,False,False
+Social Media,1,False,False,False,False
+Referral,1,False,False,False,False
+Email,1,True,False,False,False
+Organic Search,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Email,1,True,True,True,False
+Organic Search,1,True,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,True,True,False,False
+Organic Search,1,True,True,False,False
+Social Media,1,True,True,False,False
+Referral,1,False,False,False,False
+Social Media,1,True,False,False,False
+Social Media,1,True,True,True,False
+Paid Search,1,True,True,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,True,True,True,True
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,True,True,True
+Email,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Referral,1,True,True,False,False
+Organic Search,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Referral,1,True,True,False,False
+Referral,1,False,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Email,1,True,False,False,False
+Organic Search,1,True,False,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,False,False,False
+Email,1,False,False,False,False
+Referral,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Social Media,1,True,True,True,False
+Email,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,True,True,False,False
+Referral,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Referral,1,True,True,False,False
+Email,1,True,False,False,False
+Paid Search,1,True,True,True,False
+Email,1,True,False,False,False
+Organic Search,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,True,True,False,False
+Email,1,True,False,False,False
+Paid Search,1,True,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,True,False,False,False
+Referral,1,False,False,False,False
+Paid Search,1,True,True,True,True
+Social Media,1,False,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Social Media,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Organic Search,1,True,True,False,False
+Email,1,True,False,False,False
+Referral,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,True,True,True,True
+Paid Search,1,True,True,True,True
+Email,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Email,1,False,False,False,False
+Social Media,1,False,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Email,1,True,False,False,False
+Social Media,1,False,False,False,False
+Social Media,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Referral,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,True,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,True,True,False,False
+Paid Search,1,True,True,True,True
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,True,True,True,False
+Email,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,True,True,False,False
+Organic Search,1,True,True,True,True
+Paid Search,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Email,1,True,False,False,False
+Social Media,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,True,False,False
+Organic Search,1,True,False,False,False
+Social Media,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Organic Search,1,True,False,False,False
+Social Media,1,False,False,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,False,False,False,False
+Email,1,True,False,False,False
+Referral,1,True,True,False,False
+Social Media,1,False,False,False,False
+Social Media,1,False,False,False,False
+Referral,1,True,True,True,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Referral,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,True,True,True
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Email,1,False,False,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Referral,1,True,True,False,False
+Paid Search,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Email,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Social Media,1,True,True,True,False
+Social Media,1,True,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Social Media,1,False,False,False,False
+Email,1,True,True,False,False
+Social Media,1,False,False,False,False
+Social Media,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,True,True,True,True
+Email,1,True,True,True,True
+Social Media,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Social Media,1,True,False,False,False
+Organic Search,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Social Media,1,True,False,False,False
+Referral,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Referral,1,True,True,False,False
+Email,1,True,True,True,True
+Organic Search,1,False,False,False,False
+Referral,1,True,True,True,True
+Referral,1,False,False,False,False
+Social Media,1,False,False,False,False
+Social Media,1,True,True,True,False
+Paid Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Referral,1,True,True,True,True
+Paid Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Referral,1,False,False,False,False
+Social Media,1,False,False,False,False
+Email,1,True,False,False,False
+Email,1,True,True,False,False
+Organic Search,1,True,True,True,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Email,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,True,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,True,True,True,True
+Paid Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Organic Search,1,True,True,False,False
+Paid Search,1,True,True,False,False
+Paid Search,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Social Media,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,False,False,False,False
+Referral,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Referral,1,True,False,False,False
+Paid Search,1,True,True,True,True
+Email,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,True,True,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Referral,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Referral,1,True,True,True,True
+Paid Search,1,True,True,True,False
+Paid Search,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,False,False,False
+Referral,1,True,False,False,False
+Organic Search,1,True,False,False,False
+Organic Search,1,True,True,False,False
+Organic Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Referral,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Email,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Email,1,False,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,True,True,True,False
+Organic Search,1,True,True,True,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,True,True,False
+Paid Search,1,True,False,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,True,True,True,False
+Paid Search,1,False,False,False,False
+Email,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Social Media,1,True,False,False,False
+Email,1,True,True,False,False
+Social Media,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,True,True,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,True,True,True
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,True,False,False
+Referral,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Referral,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Social Media,1,True,True,True,True
+Referral,1,False,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,True,True,False,False
+Referral,1,False,False,False,False
+Social Media,1,False,False,False,False
+Email,1,False,False,False,False
+Email,1,False,False,False,False
+Referral,1,False,False,False,False
+Email,1,True,False,False,False
+Social Media,1,False,False,False,False
+Social Media,1,False,False,False,False
+Email,1,False,False,False,False
+Referral,1,True,False,False,False
+Referral,1,True,False,False,False
+Organic Search,1,True,False,False,False
+Social Media,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Referral,1,True,True,False,False
+Email,1,False,False,False,False
+Social Media,1,False,False,False,False
+Email,1,True,False,False,False
+Organic Search,1,True,True,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,True,False,False
+Social Media,1,False,False,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,True,True,False,False
+Paid Search,1,True,False,False,False
+Email,1,True,False,False,False
+Organic Search,1,True,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Referral,1,False,False,False,False
+Referral,1,False,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,True,True,True,True
+Email,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,True,True,False,False
+Email,1,True,True,True,False
+Social Media,1,False,False,False,False
+Email,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Referral,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Email,1,False,False,False,False
+Email,1,True,False,False,False
+Referral,1,True,False,False,False
+Social Media,1,False,False,False,False
+Social Media,1,False,False,False,False
+Referral,1,False,False,False,False
+Email,1,True,True,True,False
+Organic Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Email,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Email,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,False,False,False
+Organic Search,1,True,True,False,False
+Organic Search,1,True,False,False,False
+Organic Search,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Paid Search,1,True,True,False,False
+Social Media,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,True,True,True,True
+Social Media,1,False,False,False,False
+Organic Search,1,True,True,True,False
+Paid Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,True,True,True,True
+Email,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Social Media,1,True,True,False,False
+Email,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,True,True,True,False
+Email,1,True,True,False,False
+Referral,1,True,True,True,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Referral,1,False,False,False,False
+Social Media,1,True,True,True,True
+Referral,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,True,True,False,False
+Social Media,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,True,False,False
+Referral,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,True,True,True,True
+Social Media,1,False,False,False,False
+Referral,1,False,False,False,False
+Referral,1,False,False,False,False
+Email,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Referral,1,False,False,False,False
+Social Media,1,False,False,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,True,True,True,False
+Referral,1,True,False,False,False
+Social Media,1,False,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,True,True,True
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Referral,1,True,False,False,False
+Paid Search,1,True,False,False,False
+Social Media,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,True,True,True,False
+Organic Search,1,True,False,False,False
+Referral,1,False,False,False,False
+Paid Search,1,True,True,True,True
+Referral,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,True,True,False
+Organic Search,1,False,False,False,False
+Email,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Email,1,True,False,False,False
+Email,1,True,True,False,False
+Social Media,1,False,False,False,False
+Email,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Social Media,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Email,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,False,False,False
+Social Media,1,True,True,False,False
+Email,1,False,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Organic Search,1,True,True,True,True
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Social Media,1,False,False,False,False
+Email,1,True,False,False,False
+Paid Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Organic Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,False,False,False
+Organic Search,1,True,True,False,False
+Email,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,True,True,True,False
+Organic Search,1,True,False,False,False
+Referral,1,True,False,False,False
+Paid Search,1,True,False,False,False
+Organic Search,1,True,False,False,False
+Social Media,1,True,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,True,True,True,False
+Referral,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,True,False,False,False
+Email,1,False,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,True,True,False,False
+Paid Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,True,True,False
+Paid Search,1,True,True,False,False
+Organic Search,1,True,True,True,True
+Organic Search,1,False,False,False,False
+Email,1,True,True,False,False
+Organic Search,1,True,True,True,True
+Email,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Email,1,True,True,False,False
+Organic Search,1,True,False,False,False
+Social Media,1,True,False,False,False
+Paid Search,1,True,False,False,False
+Paid Search,1,True,False,False,False
+Referral,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Paid Search,1,True,True,False,False
+Paid Search,1,True,True,False,False
+Referral,1,False,False,False,False
+Email,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Email,1,True,True,True,False
+Social Media,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,True,True,True
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,True,True,True
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Email,1,True,True,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Social Media,1,False,False,False,False
+Social Media,1,True,True,True,True
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Paid Search,1,True,True,True,True
+Social Media,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,True,True,True,True
+Organic Search,1,True,False,False,False
+Email,1,False,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,True,True,True
+Organic Search,1,True,True,False,False
+Paid Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,True,True,True,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,True,False,False
+Organic Search,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Email,1,False,False,False,False
+Referral,1,True,False,False,False
+Organic Search,1,True,True,False,False
+Paid Search,1,True,True,True,True
+Referral,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,False,False,False,False
+Email,1,True,True,True,True
+Email,1,False,False,False,False
+Social Media,1,False,False,False,False
+Referral,1,True,True,True,True
+Social Media,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,True,True,True,True
+Social Media,1,True,True,False,False
+Email,1,False,False,False,False
+Referral,1,False,False,False,False
+Email,1,False,False,False,False
+Email,1,True,True,False,False
+Email,1,True,False,False,False
+Email,1,False,False,False,False
+Referral,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Social Media,1,False,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,True,True,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,True,True,False,False
+Organic Search,1,True,False,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Referral,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Referral,1,True,True,False,False
+Organic Search,1,True,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Referral,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Social Media,1,False,False,False,False
+Email,1,True,True,True,True
+Referral,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Referral,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Referral,1,False,False,False,False
+Paid Search,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Email,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,True,False,False,False
+Paid Search,1,True,True,False,False
+Email,1,True,True,False,False
+Email,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,True,True,True
+Social Media,1,False,False,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,True,True,True,True
+Paid Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,True,True,False,False
+Referral,1,False,False,False,False
+Social Media,1,False,False,False,False
+Social Media,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,True,True,False,False
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,True,True,False,False
+Email,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Referral,1,True,False,False,False
+Organic Search,1,True,True,False,False
+Email,1,False,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,True,True,True,True
+Social Media,1,False,False,False,False
+Email,1,False,False,False,False
+Email,1,False,False,False,False
+Referral,1,True,False,False,False
+Email,1,True,False,False,False
+Organic Search,1,True,True,False,False
+Email,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Organic Search,1,True,True,False,False
+Email,1,True,False,False,False
+Email,1,False,False,False,False
+Social Media,1,False,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,True,True,False,False
+Organic Search,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Referral,1,True,True,False,False
+Organic Search,1,True,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,True,False,False,False
+Email,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,True,True,True,False
+Email,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Organic Search,1,True,True,True,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Social Media,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,True,True,True
+Referral,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,True,True,False
+Organic Search,1,True,True,True,True
+Referral,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Paid Search,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Social Media,1,True,False,False,False
+Referral,1,False,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,True,True,True,False
+Organic Search,1,True,True,False,False
+Organic Search,1,True,False,False,False
+Organic Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,False,False,False,False
+Social Media,1,True,True,True,False
+Referral,1,False,False,False,False
+Email,1,True,False,False,False
+Organic Search,1,True,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,True,True,True,True
+Organic Search,1,False,False,False,False
+Paid Search,1,True,True,True,True
+Email,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Social Media,1,False,False,False,False
+Referral,1,True,True,True,True
+Organic Search,1,True,True,False,False
+Social Media,1,False,False,False,False
+Email,1,True,True,False,False
+Social Media,1,True,True,False,False
+Referral,1,True,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Social Media,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,True,True,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,True,True,False,False
+Referral,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,True,True,False
+Social Media,1,True,True,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Social Media,1,False,False,False,False
+Email,1,False,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Email,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Referral,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Social Media,1,False,False,False,False
+Referral,1,True,True,False,False
+Organic Search,1,True,True,True,True
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Email,1,True,True,True,False
+Referral,1,True,True,True,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Referral,1,False,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Email,1,True,False,False,False
+Organic Search,1,True,True,True,True
+Referral,1,True,False,False,False
+Referral,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Email,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Referral,1,False,False,False,False
+Referral,1,False,False,False,False
+Paid Search,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,True,True,True
+Organic Search,1,False,False,False,False
+Social Media,1,True,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,True,True,True,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Social Media,1,True,True,False,False
+Social Media,1,False,False,False,False
+Social Media,1,False,False,False,False
+Email,1,False,False,False,False
+Social Media,1,False,False,False,False
+Referral,1,True,False,False,False
+Email,1,True,True,False,False
+Referral,1,True,True,True,True
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,True,True,True
+Organic Search,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,False,False,False,False
+Referral,1,True,False,False,False
+Organic Search,1,True,True,False,False
+Email,1,False,False,False,False
+Paid Search,1,True,True,True,False
+Referral,1,False,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,True,True,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Referral,1,False,False,False,False
+Social Media,1,False,False,False,False
+Email,1,True,True,False,False
+Referral,1,True,True,False,False
+Email,1,True,True,True,True
+Email,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Social Media,1,False,False,False,False
+Referral,1,True,False,False,False
+Email,1,True,True,False,False
+Email,1,True,True,True,False
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Organic Search,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Email,1,True,True,False,False
+Email,1,False,False,False,False
+Paid Search,1,True,True,False,False
+Organic Search,1,True,False,False,False
+Social Media,1,False,False,False,False
+Referral,1,True,True,True,False
+Organic Search,1,True,True,False,False
+Email,1,False,False,False,False
+Social Media,1,True,True,False,False
+Social Media,1,False,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,True,True,False,False
+Organic Search,1,True,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,True,True,True,True
+Paid Search,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Organic Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,True,True,False,False
+Email,1,True,False,False,False
+Organic Search,1,True,True,False,False
+Social Media,1,False,False,False,False
+Social Media,1,False,False,False,False
+Social Media,1,True,True,True,True
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Referral,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Organic Search,1,True,True,True,False
+Paid Search,1,True,True,True,False
+Paid Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,True,True,True,True
+Organic Search,1,True,False,False,False
+Social Media,1,False,False,False,False
+Social Media,1,False,False,False,False
+Social Media,1,False,False,False,False
+Referral,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Email,1,True,True,False,False
+Organic Search,1,True,False,False,False
+Referral,1,False,False,False,False
+Email,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,True,False,False,False
+Email,1,False,False,False,False
+Email,1,True,True,False,False
+Paid Search,1,True,False,False,False
+Referral,1,False,False,False,False
+Email,1,True,True,False,False
+Paid Search,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Referral,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Social Media,1,False,False,False,False
+Referral,1,True,False,False,False
+Referral,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Referral,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Referral,1,True,True,False,False
+Referral,1,True,True,True,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Social Media,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Paid Search,1,True,True,True,True
+Paid Search,1,False,False,False,False
+Referral,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Referral,1,True,True,True,False
+Paid Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Email,1,True,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Social Media,1,False,False,False,False
+Social Media,1,True,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Email,1,False,False,False,False
+Referral,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Email,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Email,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,True,False,False,False
+Paid Search,1,True,True,True,True
+Organic Search,1,True,True,False,False
+Organic Search,1,True,True,True,True
+Paid Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,True,False,False
+Social Media,1,True,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,True,True,True,False
+Email,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Social Media,1,False,False,False,False
+Email,1,True,True,False,False
+Social Media,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,True,True,True
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,False,False,False,False
+Social Media,1,False,False,False,False
+Email,1,True,True,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,True,False,False,False
+Referral,1,False,False,False,False
+Referral,1,False,False,False,False
+Referral,1,True,True,False,False
+Referral,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,True,True,False
+Organic Search,1,True,True,False,False
+Social Media,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Organic Search,1,True,False,False,False
+Paid Search,1,True,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,True,False,False,False
+Email,1,False,False,False,False
+Email,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Referral,1,True,True,False,False
+Organic Search,1,True,False,False,False
+Email,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,True,True,True
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,True,True,False,False
+Paid Search,1,True,False,False,False
+Referral,1,True,True,False,False
+Organic Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Paid Search,1,True,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Referral,1,True,True,True,False
+Social Media,1,False,False,False,False
+Referral,1,False,False,False,False
+Referral,1,True,False,False,False
+Email,1,True,True,False,False
+Referral,1,True,True,True,True
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,True,True,True,True
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Referral,1,False,False,False,False
+Paid Search,1,True,True,False,False
+Email,1,True,False,False,False
+Paid Search,1,True,True,True,True
+Referral,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Social Media,1,False,False,False,False
+Social Media,1,True,True,False,False
+Paid Search,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Organic Search,1,True,True,False,False
+Organic Search,1,True,False,False,False
+Email,1,False,False,False,False
+Social Media,1,False,False,False,False
+Referral,1,True,True,False,False
+Referral,1,True,False,False,False
+Email,1,True,True,True,False
+Email,1,True,True,True,False
+Email,1,True,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Social Media,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,True,True,True,False
+Referral,1,True,False,False,False
+Email,1,True,False,False,False
+Social Media,1,True,True,False,False
+Social Media,1,False,False,False,False
+Email,1,True,True,True,False
+Organic Search,1,True,False,False,False
+Paid Search,1,True,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,True,True,True,True
+Paid Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Email,1,True,True,False,False
+Paid Search,1,True,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Email,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,False,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Email,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Paid Search,1,True,True,False,False
+Email,1,True,False,False,False
+Referral,1,True,True,True,False
+Email,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,True,True,False,False
+Referral,1,True,True,False,False
+Organic Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,True,True,False
+Referral,1,False,False,False,False
+Paid Search,1,True,True,False,False
+Email,1,False,False,False,False
+Referral,1,False,False,False,False
+Referral,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,True,True,True,False
+Organic Search,1,True,False,False,False
+Email,1,True,True,False,False
+Social Media,1,False,False,False,False
+Email,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,True,True,True
+Organic Search,1,True,False,False,False
+Social Media,1,True,True,True,True
+Social Media,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Email,1,True,False,False,False
+Paid Search,1,True,True,False,False
+Email,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,True,True,True
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,True,True,True,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Email,1,True,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Paid Search,1,True,False,False,False
+Referral,1,False,False,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,True,True,False,False
+Email,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,True,True,True,True
+Paid Search,1,False,False,False,False
+Paid Search,1,True,True,False,False
+Organic Search,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Email,1,False,False,False,False
+Social Media,1,False,False,False,False
+Referral,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Referral,1,True,True,False,False
+Social Media,1,True,True,False,False
+Email,1,False,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Referral,1,False,False,False,False
+Referral,1,False,False,False,False
+Referral,1,False,False,False,False
+Email,1,True,True,True,True
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,True,True,True
+Email,1,True,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,True,True,False,False
+Email,1,True,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Email,1,False,False,False,False
+Email,1,False,False,False,False
+Social Media,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,False,False,False
+Email,1,True,True,False,False
+Email,1,True,False,False,False
+Paid Search,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Referral,1,False,False,False,False
+Referral,1,False,False,False,False
+Social Media,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Social Media,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Social Media,1,True,True,False,False
+Email,1,True,False,False,False
+Organic Search,1,True,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Organic Search,1,True,False,False,False
+Email,1,True,True,True,True
+Referral,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,True,True,True,False
+Paid Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Email,1,False,False,False,False
+Referral,1,False,False,False,False
+Paid Search,1,True,True,False,False
+Organic Search,1,True,True,False,False
+Paid Search,1,True,True,True,True
+Social Media,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Referral,1,True,True,False,False
+Social Media,1,True,True,True,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,False,False,False,False
+Referral,1,False,False,False,False
+Social Media,1,False,False,False,False
+Email,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Referral,1,False,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Email,1,True,False,False,False
+Paid Search,1,True,False,False,False
+Email,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,True,True,False,False
+Email,1,False,False,False,False
+Referral,1,False,False,False,False
+Paid Search,1,True,True,True,True
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,True,True,True,True
+Paid Search,1,True,False,False,False
+Organic Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,True,True,False,False
+Organic Search,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Social Media,1,True,False,False,False
+Paid Search,1,True,False,False,False
+Paid Search,1,True,False,False,False
+Email,1,True,True,False,False
+Email,1,True,False,False,False
+Paid Search,1,True,False,False,False
+Social Media,1,True,False,False,False
+Paid Search,1,True,True,True,False
+Paid Search,1,True,False,False,False
+Referral,1,False,False,False,False
+Email,1,True,False,False,False
+Organic Search,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,True,True,True,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,True,True,True,True
+Organic Search,1,True,False,False,False
+Email,1,False,False,False,False
+Referral,1,False,False,False,False
+Email,1,True,True,False,False
+Paid Search,1,True,False,False,False
+Referral,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,True,True,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Referral,1,True,True,True,True
+Paid Search,1,True,False,False,False
+Paid Search,1,True,True,True,False
+Organic Search,1,False,False,False,False
+Referral,1,True,True,True,True
+Organic Search,1,True,True,True,True
+Referral,1,True,False,False,False
+Referral,1,False,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Email,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,True,True,False,False
+Email,1,True,False,False,False
+Email,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Email,1,False,False,False,False
+Social Media,1,False,False,False,False
+Social Media,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,True,True,True,False
+Email,1,False,False,False,False
+Social Media,1,False,False,False,False
+Social Media,1,False,False,False,False
+Referral,1,False,False,False,False
+Referral,1,False,False,False,False
+Email,1,True,True,True,True
+Organic Search,1,True,True,False,False
+Email,1,True,False,False,False
+Organic Search,1,True,True,True,True
+Paid Search,1,False,False,False,False
+Email,1,True,False,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Social Media,1,False,False,False,False
+Email,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Paid Search,1,True,True,True,True
+Email,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Email,1,True,True,False,False
+Email,1,True,False,False,False
+Paid Search,1,True,False,False,False
+Email,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,True,True,False
+Paid Search,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Referral,1,True,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,True,True,False
+Email,1,False,False,False,False
+Organic Search,1,True,True,True,True
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Social Media,1,True,False,False,False
+Referral,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,True,True,False,False
+Email,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,True,True,True,True
+Email,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Email,1,True,False,False,False
+Referral,1,False,False,False,False
+Referral,1,True,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Email,1,True,True,False,False
+Organic Search,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,True,True,True
+Organic Search,1,True,True,False,False
+Social Media,1,False,False,False,False
+Referral,1,True,False,False,False
+Social Media,1,False,False,False,False
+Email,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Email,1,True,False,False,False
+Referral,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Email,1,False,False,False,False
+Referral,1,False,False,False,False
+Email,1,False,False,False,False
+Email,1,True,False,False,False
+Email,1,False,False,False,False
+Email,1,False,False,False,False
+Referral,1,False,False,False,False
+Social Media,1,False,False,False,False
+Social Media,1,True,True,False,False
+Referral,1,True,True,False,False
+Email,1,True,False,False,False
+Paid Search,1,True,True,False,False
+Email,1,True,True,False,False
+Organic Search,1,True,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Social Media,1,False,False,False,False
+Email,1,True,False,False,False
+Paid Search,1,True,False,False,False
+Paid Search,1,True,True,True,False
+Social Media,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,True,False,False,False
+Paid Search,1,True,False,False,False
+Paid Search,1,True,True,True,True
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,True,False,False,False
+Referral,1,False,False,False,False
+Email,1,True,True,True,True
+Organic Search,1,True,True,False,False
+Email,1,False,False,False,False
+Referral,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Referral,1,True,True,True,False
+Referral,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,True,False,False
+Email,1,False,False,False,False
+Email,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Organic Search,1,True,True,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,True,False,False,False
+Social Media,1,False,False,False,False
+Referral,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,True,True,False,False
+Email,1,True,True,True,False
+Referral,1,False,False,False,False
+Referral,1,True,False,False,False
+Referral,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Paid Search,1,True,True,False,False
+Social Media,1,True,True,True,True
+Social Media,1,True,False,False,False
+Organic Search,1,True,True,True,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Referral,1,False,False,False,False
+Referral,1,True,True,True,True
+Organic Search,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Referral,1,True,True,False,False
+Referral,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,True,True,True,True
+Organic Search,1,True,True,False,False
+Paid Search,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Referral,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,True,False,False
+Organic Search,1,True,False,False,False
+Organic Search,1,True,True,False,False
+Referral,1,False,False,False,False
+Social Media,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,True,False,False
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Referral,1,False,False,False,False
+Paid Search,1,True,True,True,False
+Organic Search,1,True,False,False,False
+Email,1,False,False,False,False
+Referral,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Social Media,1,False,False,False,False
+Email,1,False,False,False,False
+Email,1,True,True,False,False
+Organic Search,1,True,False,False,False
+Email,1,True,False,False,False
+Social Media,1,False,False,False,False
+Social Media,1,False,False,False,False
+Email,1,False,False,False,False
+Email,1,True,True,True,True
+Referral,1,False,False,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,True,True,True,True
+Email,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,True,True,True,True
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,True,True,False,False
+Email,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Paid Search,1,True,True,True,True
+Paid Search,1,True,True,False,False
+Referral,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Referral,1,False,False,False,False
+Email,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Referral,1,True,False,False,False
+Referral,1,True,True,True,False
+Referral,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Email,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Social Media,1,False,False,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Email,1,False,False,False,False
+Referral,1,True,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,True,True,True,True
+Paid Search,1,True,True,False,False
+Organic Search,1,True,True,False,False
+Email,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,True,True,True,True
+Email,1,True,True,True,False
+Social Media,1,False,False,False,False
+Referral,1,True,True,False,False
+Organic Search,1,True,False,False,False
+Referral,1,True,False,False,False
+Email,1,True,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Email,1,True,False,False,False
+Email,1,False,False,False,False
+Referral,1,False,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,True,True,True,True
+Paid Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,True,True,True
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,True,False,False,False
+Organic Search,1,True,True,True,True
+Organic Search,1,True,True,False,False
+Referral,1,True,True,True,True
+Email,1,True,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,True,True,True,False
+Email,1,True,True,True,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Email,1,False,False,False,False
+Email,1,True,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Referral,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,True,True,True
+Paid Search,1,False,False,False,False
+Email,1,True,False,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,True,True,True,True
+Paid Search,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Social Media,1,True,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,True,True,False,False
+Paid Search,1,True,True,False,False
+Organic Search,1,True,False,False,False
+Email,1,True,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Social Media,1,False,False,False,False
+Referral,1,False,False,False,False
+Paid Search,1,True,True,False,False
+Email,1,False,False,False,False
+Email,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Paid Search,1,True,True,False,False
+Referral,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Email,1,True,False,False,False
+Referral,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Social Media,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,True,True,False
+Social Media,1,True,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,False,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Email,1,False,False,False,False
+Referral,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,True,True,True,True
+Organic Search,1,True,False,False,False
+Referral,1,True,False,False,False
+Paid Search,1,True,True,True,True
+Paid Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Email,1,True,True,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Email,1,True,True,False,False
+Social Media,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Email,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Referral,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Social Media,1,True,True,False,False
+Email,1,False,False,False,False
+Social Media,1,True,True,True,False
+Paid Search,1,True,True,False,False
+Paid Search,1,True,False,False,False
+Organic Search,1,True,False,False,False
+Social Media,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Paid Search,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Referral,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Referral,1,True,False,False,False
+Email,1,True,True,False,False
+Email,1,True,False,False,False
+Referral,1,False,False,False,False
+Email,1,True,True,True,True
+Email,1,False,False,False,False
+Email,1,True,True,True,True
+Referral,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,True,True,False,False
+Referral,1,False,False,False,False
+Organic Search,1,True,True,True,True
+Organic Search,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,True,False,False
+Email,1,True,False,False,False
+Referral,1,True,False,False,False
+Paid Search,1,True,True,True,True
+Paid Search,1,False,False,False,False
+Email,1,False,False,False,False
+Referral,1,True,True,False,False
+Email,1,False,False,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,True,True,True
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Social Media,1,True,True,False,False
+Social Media,1,False,False,False,False
+Referral,1,False,False,False,False
+Referral,1,True,True,True,True
+Paid Search,1,False,False,False,False
+Organic Search,1,True,True,True,False
+Social Media,1,False,False,False,False
+Paid Search,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,True,False,False
+Email,1,False,False,False,False
+Social Media,1,True,True,True,True
+Paid Search,1,False,False,False,False
+Email,1,True,True,True,False
+Social Media,1,False,False,False,False
+Organic Search,1,True,True,True,True
+Email,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Social Media,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,True,True,True,True
+Organic Search,1,True,False,False,False
+Social Media,1,False,False,False,False
+Referral,1,False,False,False,False
+Referral,1,True,False,False,False
+Organic Search,1,True,False,False,False
+Social Media,1,False,False,False,False
+Referral,1,True,False,False,False
+Email,1,True,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,True,True,True
+Email,1,False,False,False,False
+Paid Search,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,True,True,True,True
+Social Media,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Organic Search,1,True,True,False,False
+Organic Search,1,True,True,False,False
+Referral,1,True,False,False,False
+Organic Search,1,True,True,True,True
+Paid Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Referral,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Social Media,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,True,False,False,False
+Email,1,False,False,False,False
+Email,1,True,True,True,True
+Referral,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Organic Search,1,True,False,False,False
+Email,1,True,False,False,False
+Email,1,True,True,True,True
+Paid Search,1,True,False,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,True,True,False,False
+Referral,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,True,True,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Email,1,True,True,True,True
+Organic Search,1,True,False,False,False
+Organic Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Email,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,False,False,False
+Referral,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Social Media,1,False,False,False,False
+Email,1,True,True,False,False
+Organic Search,1,True,True,True,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Email,1,True,True,False,False
+Referral,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Email,1,True,False,False,False
+Email,1,True,False,False,False
+Social Media,1,True,False,False,False
+Referral,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Email,1,False,False,False,False
+Referral,1,False,False,False,False
+Social Media,1,False,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,True,True,False,False
+Organic Search,1,True,True,False,False
+Email,1,False,False,False,False
+Email,1,True,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Email,1,False,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Email,1,True,False,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,True,True,True,True
+Email,1,True,True,True,False
+Paid Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,True,True,True,True
+Organic Search,1,True,True,True,False
+Organic Search,1,True,False,False,False
+Email,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,True,True,True
+Paid Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Paid Search,1,True,False,False,False
+Email,1,True,False,False,False
+Referral,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Referral,1,True,True,True,False
+Paid Search,1,True,True,True,True
+Email,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Referral,1,False,False,False,False
+Email,1,True,True,False,False
+Referral,1,False,False,False,False
+Referral,1,False,False,False,False
+Social Media,1,True,True,True,False
+Social Media,1,False,False,False,False
+Email,1,False,False,False,False
+Email,1,True,True,False,False
+Paid Search,1,True,True,True,True
+Email,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,True,True,False,False
+Email,1,True,False,False,False
+Organic Search,1,True,True,True,False
+Organic Search,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,True,True,False,False
+Email,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,True,False,False
+Email,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Email,1,True,True,True,False
+Organic Search,1,True,False,False,False
+Social Media,1,False,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Email,1,False,False,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Referral,1,True,True,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Social Media,1,False,False,False,False
+Email,1,False,False,False,False
+Email,1,True,True,False,False
+Email,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,True,True,True
+Paid Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Referral,1,False,False,False,False
+Email,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,True,True,True,True
+Social Media,1,False,False,False,False
+Paid Search,1,True,True,True,True
+Email,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Email,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,False,False,False,False
+Email,1,False,False,False,False
+Social Media,1,True,False,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Social Media,1,False,False,False,False
+Referral,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Social Media,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,True,True,True,True
+Social Media,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,True,False,False
+Social Media,1,False,False,False,False
+Email,1,True,False,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,True,False,False,False
+Email,1,True,False,False,False
+Paid Search,1,True,True,True,True
+Email,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Social Media,1,False,False,False,False
+Social Media,1,False,False,False,False
+Email,1,False,False,False,False
+Referral,1,False,False,False,False
+Referral,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Social Media,1,True,True,True,False
+Organic Search,1,True,True,False,False
+Organic Search,1,True,True,True,False
+Social Media,1,True,True,False,False
+Email,1,False,False,False,False
+Referral,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,True,True,True,True
+Social Media,1,False,False,False,False
+Email,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,True,True,True,True
+Email,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Referral,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,True,False,False
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Referral,1,False,False,False,False
+Referral,1,True,True,False,False
+Organic Search,1,True,True,True,True
+Referral,1,False,False,False,False
+Referral,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Referral,1,True,False,False,False
+Referral,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,True,False,False
+Email,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Email,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Referral,1,True,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Organic Search,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Referral,1,True,False,False,False
+Social Media,1,False,False,False,False
+Email,1,False,False,False,False
+Social Media,1,False,False,False,False
+Email,1,True,True,True,True
+Email,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,True,True,False,False
+Paid Search,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,True,True,True,True
+Email,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Referral,1,False,False,False,False
+Referral,1,True,True,False,False
+Referral,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Paid Search,1,True,False,False,False
+Organic Search,1,True,True,False,False
+Referral,1,True,True,True,True
+Organic Search,1,True,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,True,True,True,True
+Organic Search,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Email,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Referral,1,True,True,True,False
+Organic Search,1,True,True,False,False
+Organic Search,1,True,True,True,True
+Referral,1,False,False,False,False
+Email,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Referral,1,True,True,False,False
+Email,1,True,True,False,False
+Referral,1,False,False,False,False
+Social Media,1,False,False,False,False
+Email,1,False,False,False,False
+Social Media,1,True,False,False,False
+Email,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,False,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,True,True,False,False
+Referral,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Referral,1,True,True,True,True
+Social Media,1,False,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,True,True,True
+Referral,1,False,False,False,False
+Paid Search,1,True,True,True,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,True,True,False,False
+Email,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,True,True,True
+Email,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Referral,1,True,False,False,False
+Email,1,False,False,False,False
+Referral,1,True,True,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Email,1,False,False,False,False
+Social Media,1,True,True,False,False
+Organic Search,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Organic Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Email,1,True,True,True,True
+Referral,1,True,True,True,True
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Email,1,False,False,False,False
+Email,1,True,True,True,True
+Paid Search,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,True,True,True
+Social Media,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,True,True,True,False
+Email,1,False,False,False,False
+Referral,1,True,False,False,False
+Referral,1,False,False,False,False
+Paid Search,1,True,True,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,True,True,True,False
+Organic Search,1,True,True,False,False
+Referral,1,False,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Referral,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,True,True,True
+Paid Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Referral,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,True,True,True,False
+Referral,1,True,False,False,False
+Referral,1,True,True,False,False
+Email,1,True,True,True,True
+Email,1,False,False,False,False
+Email,1,True,True,True,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,True,True,True
+Referral,1,True,True,False,False
+Email,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Social Media,1,False,False,False,False
+Social Media,1,False,False,False,False
+Referral,1,True,True,True,True
+Social Media,1,False,False,False,False
+Paid Search,1,True,True,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,True,True,True,True
+Organic Search,1,False,False,False,False
+Organic Search,1,True,True,True,True
+Paid Search,1,True,True,False,False
+Referral,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,True,True,False
+Referral,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Social Media,1,True,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,True,True,True,True
+Organic Search,1,True,False,False,False
+Organic Search,1,True,False,False,False
+Paid Search,1,True,True,False,False
+Email,1,False,False,False,False
+Organic Search,1,True,True,True,False
+Social Media,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,True,True,True
+Referral,1,False,False,False,False
+Email,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Email,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Referral,1,False,False,False,False
+Social Media,1,False,False,False,False
+Referral,1,True,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Social Media,1,True,True,True,False
+Organic Search,1,True,False,False,False
+Social Media,1,False,False,False,False
+Social Media,1,True,False,False,False
+Referral,1,False,False,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Organic Search,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Social Media,1,False,False,False,False
+Social Media,1,False,False,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Referral,1,True,True,False,False
+Organic Search,1,True,True,False,False
+Paid Search,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Email,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Referral,1,True,False,False,False
+Referral,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,True,True,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Email,1,True,True,False,False
+Social Media,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,True,False,False,False
+Email,1,True,True,False,False
+Email,1,True,False,False,False
+Referral,1,False,False,False,False
+Social Media,1,False,False,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Email,1,True,True,False,False
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Paid Search,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,True,True,True,False
+Organic Search,1,True,True,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Email,1,True,True,True,False
+Paid Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Email,1,True,False,False,False
+Social Media,1,False,False,False,False
+Social Media,1,False,False,False,False
+Social Media,1,True,True,False,False
+Email,1,True,False,False,False
+Referral,1,False,False,False,False
+Email,1,False,False,False,False
+Email,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,True,True,True
+Email,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Organic Search,1,True,True,True,True
+Organic Search,1,False,False,False,False
+Social Media,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,False,False,False,False
+Referral,1,True,True,True,True
+Referral,1,True,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Paid Search,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,True,True,True
+Email,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Email,1,True,True,True,True
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,True,True,True
+Email,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,True,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Referral,1,False,False,False,False
+Email,1,False,False,False,False
+Email,1,True,False,False,False
+Email,1,True,True,False,False
+Referral,1,False,False,False,False
+Referral,1,True,True,True,True
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Social Media,1,False,False,False,False
+Referral,1,False,False,False,False
+Social Media,1,False,False,False,False
+Referral,1,True,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,True,True,True,False
+Organic Search,1,False,False,False,False
+Paid Search,1,True,True,False,False
+Referral,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Social Media,1,True,True,True,True
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Referral,1,False,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,True,True,True,True
+Social Media,1,True,True,True,True
+Referral,1,True,False,False,False
+Paid Search,1,True,False,False,False
+Referral,1,True,False,False,False
+Email,1,False,False,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Referral,1,True,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Email,1,True,False,False,False
+Email,1,True,False,False,False
+Social Media,1,True,True,False,False
+Social Media,1,False,False,False,False
+Referral,1,False,False,False,False
+Referral,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Email,1,True,False,False,False
+Email,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Referral,1,False,False,False,False
+Email,1,True,True,True,True
+Organic Search,1,True,True,False,False
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Social Media,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Referral,1,True,False,False,False
+Paid Search,1,True,True,False,False
+Social Media,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Referral,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,True,True,True,True
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Paid Search,1,True,True,False,False
+Paid Search,1,True,True,True,True
+Referral,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,True,True,True,True
+Paid Search,1,True,False,False,False
+Organic Search,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Email,1,False,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,False,False,False,False
+Referral,1,False,False,False,False
+Email,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,True,True,True,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,True,True,False,False
+Email,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,True,True,False
+Email,1,True,True,True,False
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,False,False,False
+Social Media,1,True,True,True,True
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,True,True,True
+Social Media,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Referral,1,False,False,False,False
+Referral,1,False,False,False,False
+Email,1,True,True,True,False
+Email,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Email,1,True,True,False,False
+Organic Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Social Media,1,True,True,False,False
+Paid Search,1,True,True,True,True
+Organic Search,1,True,False,False,False
+Organic Search,1,True,True,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,True,True,True,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Referral,1,True,True,False,False
+Paid Search,1,True,False,False,False
+Email,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,True,True,True,True
+Organic Search,1,True,True,False,False
+Social Media,1,True,False,False,False
+Referral,1,False,False,False,False
+Social Media,1,True,False,False,False
+Organic Search,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Referral,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Social Media,1,False,False,False,False
+Email,1,True,True,True,True
+Referral,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Paid Search,1,True,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,True,False,False
+Organic Search,1,True,False,False,False
+Referral,1,False,False,False,False
+Social Media,1,True,True,False,False
+Email,1,True,False,False,False
+Organic Search,1,True,True,True,True
+Email,1,False,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,True,False,False,False
+Organic Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,True,False,False,False
+Referral,1,True,False,False,False
+Organic Search,1,True,False,False,False
+Organic Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Organic Search,1,True,False,False,False
+Email,1,True,False,False,False
+Referral,1,True,True,True,True
+Paid Search,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,True,False,False,False
+Referral,1,True,False,False,False
+Referral,1,True,True,True,False
+Referral,1,True,False,False,False
+Social Media,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Referral,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Social Media,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Organic Search,1,True,True,False,False
+Email,1,False,False,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Email,1,True,True,False,False
+Paid Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Email,1,False,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Email,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,True,True,True,True
+Social Media,1,False,False,False,False
+Referral,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,True,True,False,False
+Email,1,True,True,False,False
+Email,1,True,False,False,False
+Referral,1,False,False,False,False
+Referral,1,True,False,False,False
+Email,1,True,False,False,False
+Social Media,1,True,True,False,False
+Social Media,1,False,False,False,False
+Email,1,False,False,False,False
+Email,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Organic Search,1,True,False,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Social Media,1,False,False,False,False
+Referral,1,False,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,True,True,True,True
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Organic Search,1,True,False,False,False
+Referral,1,False,False,False,False
+Referral,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Organic Search,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,True,True,True,True
+Organic Search,1,True,False,False,False
+Organic Search,1,True,True,False,False
+Email,1,True,True,True,True
+Organic Search,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,False,False,False,False
+Email,1,True,True,False,False
+Paid Search,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,False,False,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Paid Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Social Media,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,True,True,False,False
+Email,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Referral,1,True,False,False,False
+Referral,1,True,False,False,False
+Referral,1,True,False,False,False
+Email,1,True,True,True,False
+Email,1,False,False,False,False
+Referral,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Social Media,1,False,False,False,False
+Email,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Referral,1,False,False,False,False
+Social Media,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Email,1,False,False,False,False
+Referral,1,False,False,False,False
+Email,1,True,False,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,True,True,True,True
+Email,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,False,False,False
+Email,1,False,False,False,False
+Referral,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,True,True,True
+Paid Search,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,True,True,True,True
+Referral,1,False,False,False,False
+Referral,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Referral,1,True,True,False,False
+Referral,1,False,False,False,False
+Referral,1,True,True,True,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,True,True,False,False
+Referral,1,False,False,False,False
+Social Media,1,False,False,False,False
+Referral,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,True,False,False
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Email,1,True,False,False,False
+Organic Search,1,True,True,True,False
+Organic Search,1,True,False,False,False
+Email,1,True,True,True,True
+Social Media,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Email,1,True,False,False,False
+Referral,1,False,False,False,False
+Paid Search,1,True,True,True,False
+Referral,1,True,False,False,False
+Organic Search,1,True,False,False,False
+Paid Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Organic Search,1,True,False,False,False
+Paid Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Referral,1,True,False,False,False
+Referral,1,False,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,True,True,True,True
+Organic Search,1,True,False,False,False
+Paid Search,1,True,True,False,False
+Email,1,False,False,False,False
+Email,1,True,True,False,False
+Organic Search,1,True,False,False,False
+Organic Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,True,True,False
+Paid Search,1,True,True,False,False
+Email,1,False,False,False,False
+Social Media,1,False,False,False,False
+Social Media,1,False,False,False,False
+Email,1,True,True,False,False
+Social Media,1,False,False,False,False
+Social Media,1,False,False,False,False
+Referral,1,False,False,False,False
+Referral,1,True,False,False,False
+Organic Search,1,True,False,False,False
+Paid Search,1,True,False,False,False
+Organic Search,1,True,True,False,False
+Organic Search,1,True,False,False,False
+Social Media,1,False,False,False,False
+Email,1,False,False,False,False
+Referral,1,False,False,False,False
+Referral,1,False,False,False,False
+Social Media,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,True,True,True
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,False,False,False
+Referral,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,True,True,False
+Organic Search,1,True,False,False,False
+Referral,1,True,False,False,False
+Paid Search,1,True,True,True,True
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,True,True,False,False
+Paid Search,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,True,True,True,False
+Social Media,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Social Media,1,True,False,False,False
+Referral,1,False,False,False,False
+Email,1,False,False,False,False
+Referral,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Paid Search,1,True,False,False,False
+Social Media,1,True,False,False,False
+Social Media,1,False,False,False,False
+Email,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,True,True,True,True
+Social Media,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Referral,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,True,True,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,True,True,True,True
+Paid Search,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Referral,1,True,False,False,False
+Email,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,True,False,False,False
+Paid Search,1,True,True,False,False
+Paid Search,1,True,False,False,False
+Referral,1,False,False,False,False
+Referral,1,True,True,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,True,True,False,False
+Email,1,True,False,False,False
+Organic Search,1,True,False,False,False
+Paid Search,1,True,False,False,False
+Organic Search,1,True,True,True,True
+Social Media,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,True,True,False,False
+Social Media,1,True,False,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,True,True,False,False
+Organic Search,1,True,False,False,False
+Referral,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Social Media,1,True,False,False,False
+Email,1,True,True,False,False
+Referral,1,True,True,True,True
+Organic Search,1,False,False,False,False
+Email,1,True,True,True,False
+Organic Search,1,True,False,False,False
+Social Media,1,True,False,False,False
+Referral,1,True,False,False,False
+Social Media,1,True,True,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Email,1,True,False,False,False
+Organic Search,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Organic Search,1,True,False,False,False
+Social Media,1,False,False,False,False
+Referral,1,False,False,False,False
+Social Media,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,True,True,True
+Organic Search,1,True,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,False,False,False
+Email,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Email,1,False,False,False,False
+Email,1,True,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Email,1,True,True,False,False
+Referral,1,True,True,True,True
+Paid Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Social Media,1,False,False,False,False
+Email,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Social Media,1,False,False,False,False
+Social Media,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Email,1,True,True,False,False
+Referral,1,True,True,True,False
+Email,1,False,False,False,False
+Email,1,False,False,False,False
+Referral,1,False,False,False,False
+Email,1,False,False,False,False
+Social Media,1,False,False,False,False
+Email,1,True,False,False,False
+Email,1,False,False,False,False
+Email,1,True,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,True,True,True,True
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Paid Search,1,True,True,True,True
+Paid Search,1,False,False,False,False
+Email,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Email,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Organic Search,1,True,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,False,False,False
+Referral,1,True,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Referral,1,True,True,False,False
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Organic Search,1,True,False,False,False
+Social Media,1,False,False,False,False
+Referral,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,True,False,False
+Email,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Email,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Organic Search,1,True,False,False,False
+Social Media,1,False,False,False,False
+Email,1,True,False,False,False
+Email,1,False,False,False,False
+Referral,1,True,False,False,False
+Organic Search,1,True,True,False,False
+Email,1,True,False,False,False
+Email,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Referral,1,True,False,False,False
+Email,1,False,False,False,False
+Referral,1,True,True,True,True
+Organic Search,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,False,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,False,False,False
+Organic Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,True,True,False,False
+Organic Search,1,True,True,False,False
+Paid Search,1,True,True,False,False
+Organic Search,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Referral,1,False,False,False,False
+Email,1,False,False,False,False
+Referral,1,True,True,True,True
+Organic Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Paid Search,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Email,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Email,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Social Media,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Paid Search,1,True,True,True,False
+Paid Search,1,False,False,False,False
+Email,1,True,True,False,False
+Referral,1,False,False,False,False
+Social Media,1,False,False,False,False
+Social Media,1,False,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Organic Search,1,True,True,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Referral,1,False,False,False,False
+Referral,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Email,1,True,False,False,False
+Email,1,True,True,True,True
+Organic Search,1,True,True,True,True
+Email,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Referral,1,True,True,False,False
+Social Media,1,True,False,False,False
+Organic Search,1,True,False,False,False
+Email,1,True,True,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Paid Search,1,True,False,False,False
+Organic Search,1,True,True,True,True
+Social Media,1,True,True,True,False
+Email,1,True,False,False,False
+Paid Search,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Referral,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Referral,1,False,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Organic Search,1,True,True,True,False
+Paid Search,1,True,False,False,False
+Email,1,True,False,False,False
+Email,1,False,False,False,False
+Social Media,1,True,False,False,False
+Social Media,1,False,False,False,False
+Social Media,1,True,False,False,False
+Email,1,True,True,True,True
+Paid Search,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Email,1,True,True,True,True
+Email,1,False,False,False,False
+Referral,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Social Media,1,False,False,False,False
+Email,1,False,False,False,False
+Referral,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Referral,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Email,1,True,True,True,False
+Email,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,True,True,False,False
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,True,True,True,True
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Referral,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,True,True,True,True
+Organic Search,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Referral,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Email,1,False,False,False,False
+Email,1,True,True,False,False
+Organic Search,1,True,True,True,True
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,False,False,False,False
+Referral,1,True,True,True,True
+Referral,1,False,False,False,False
+Email,1,False,False,False,False
+Email,1,False,False,False,False
+Email,1,True,True,False,False
+Referral,1,True,False,False,False
+Email,1,True,True,False,False
+Organic Search,1,True,True,True,False
+Organic Search,1,False,False,False,False
+Email,1,True,True,False,False
+Email,1,True,False,False,False
+Referral,1,True,True,False,False
+Organic Search,1,True,False,False,False
+Email,1,True,True,False,False
+Referral,1,False,False,False,False
+Referral,1,False,False,False,False
+Email,1,True,False,False,False
+Email,1,False,False,False,False
+Email,1,True,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,True,True,True,True
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Email,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Social Media,1,True,True,True,False
+Paid Search,1,True,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Email,1,False,False,False,False
+Organic Search,1,True,True,True,True
+Paid Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,True,False,False,False
+Referral,1,False,False,False,False
+Referral,1,False,False,False,False
+Paid Search,1,True,True,True,True
+Email,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Paid Search,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Social Media,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Social Media,1,False,False,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,True,False,False,False
+Referral,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,False,False,False,False
+Referral,1,True,True,False,False
+Referral,1,True,False,False,False
+Organic Search,1,True,True,True,True
+Referral,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Referral,1,False,False,False,False
+Email,1,False,False,False,False
+Email,1,False,False,False,False
+Social Media,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,True,False,False,False
+Organic Search,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,True,True,False,False
+Social Media,1,False,False,False,False
+Email,1,False,False,False,False
+Referral,1,False,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Social Media,1,False,False,False,False
+Email,1,True,True,True,False
+Referral,1,True,True,False,False
+Organic Search,1,True,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Paid Search,1,True,False,False,False
+Paid Search,1,True,True,True,True
+Paid Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,False,False,False
+Referral,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,True,True,True
+Organic Search,1,True,False,False,False
+Organic Search,1,True,False,False,False
+Paid Search,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Referral,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Social Media,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,True,True,True
+Paid Search,1,False,False,False,False
+Email,1,True,True,True,True
+Organic Search,1,False,False,False,False
+Paid Search,1,True,True,True,True
+Organic Search,1,True,False,False,False
+Referral,1,False,False,False,False
+Email,1,True,False,False,False
+Organic Search,1,True,False,False,False
+Paid Search,1,True,False,False,False
+Email,1,False,False,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Social Media,1,True,True,True,False
+Email,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Email,1,False,False,False,False
+Referral,1,True,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,True,True,True,False
+Organic Search,1,True,True,True,False
+Referral,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,True,False,False
+Email,1,True,True,False,False
+Social Media,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Email,1,True,True,False,False
+Email,1,True,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,True,True,True,True
+Organic Search,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Referral,1,True,True,False,False
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Email,1,True,False,False,False
+Paid Search,1,True,True,False,False
+Organic Search,1,True,True,True,True
+Organic Search,1,True,True,True,True
+Email,1,False,False,False,False
+Paid Search,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Social Media,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Referral,1,True,False,False,False
+Email,1,True,True,False,False
+Organic Search,1,True,True,True,True
+Referral,1,True,True,True,False
+Email,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Organic Search,1,True,True,True,False
+Organic Search,1,False,False,False,False
+Social Media,1,True,True,True,True
+Organic Search,1,False,False,False,False
+Social Media,1,True,False,False,False
+Social Media,1,False,False,False,False
+Referral,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,True,False,False
+Paid Search,1,True,True,False,False
+Email,1,False,False,False,False
+Email,1,False,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Social Media,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,True,True,True,True
+Paid Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Referral,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,True,False,False,False
+Organic Search,1,True,False,False,False
+Social Media,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,True,True,False
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,True,True,True,True
+Paid Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Email,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,True,True,True,False
+Organic Search,1,True,True,True,True
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,True,True,False,False
+Referral,1,True,True,True,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Email,1,True,True,True,False
+Email,1,False,False,False,False
+Social Media,1,True,False,False,False
+Email,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,True,True,False,False
+Email,1,True,False,False,False
+Paid Search,1,True,True,False,False
+Organic Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,True,True,True,True
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,True,True,True,True
+Paid Search,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,True,True,False,False
+Social Media,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Referral,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Social Media,1,True,True,False,False
+Organic Search,1,True,True,True,True
+Organic Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,True,True,True,True
+Paid Search,1,True,True,False,False
+Organic Search,1,True,True,False,False
+Referral,1,False,False,False,False
+Email,1,True,True,False,False
+Paid Search,1,True,False,False,False
+Paid Search,1,True,False,False,False
+Email,1,True,False,False,False
+Organic Search,1,True,False,False,False
+Organic Search,1,True,True,False,False
+Referral,1,False,False,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,False,False,False
+Referral,1,False,False,False,False
+Referral,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Referral,1,True,False,False,False
+Email,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Social Media,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,True,True,False
+Paid Search,1,False,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Email,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,True,True,False,False
+Email,1,False,False,False,False
+Paid Search,1,True,True,True,False
+Social Media,1,False,False,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Email,1,True,True,False,False
+Email,1,False,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,True,True,False,False
+Paid Search,1,True,False,False,False
+Referral,1,False,False,False,False
+Referral,1,False,False,False,False
+Social Media,1,True,True,True,False
+Email,1,False,False,False,False
+Referral,1,False,False,False,False
+Paid Search,1,True,True,True,True
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,True,True,True,False
+Referral,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,True,True,True
+Organic Search,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Email,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Organic Search,1,True,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Referral,1,True,True,True,True
+Paid Search,1,True,False,False,False
+Referral,1,False,False,False,False
+Email,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,True,True,False,False
+Paid Search,1,True,True,True,True
+Email,1,True,True,True,False
+Social Media,1,False,False,False,False
+Organic Search,1,True,True,True,True
+Email,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Referral,1,True,True,False,False
+Referral,1,False,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,True,True,False,False
+Referral,1,True,False,False,False
+Email,1,False,False,False,False
+Email,1,False,False,False,False
+Social Media,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Email,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Social Media,1,True,False,False,False
+Email,1,False,False,False,False
+Email,1,True,True,False,False
+Email,1,True,True,False,False
+Organic Search,1,True,False,False,False
+Social Media,1,True,False,False,False
+Email,1,True,True,False,False
+Email,1,False,False,False,False
+Paid Search,1,True,True,False,False
+Email,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,True,True,True,True
+Email,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,True,True,False,False
+Email,1,True,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Email,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Organic Search,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,True,True,True,True
+Social Media,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,False,False,False,False
+Referral,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,False,False,False
+Paid Search,1,True,False,False,False
+Organic Search,1,True,True,True,True
+Social Media,1,True,False,False,False
+Referral,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Referral,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,True,True,True,False
+Social Media,1,False,False,False,False
+Organic Search,1,True,True,True,True
+Social Media,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,False,False,False,False
+Referral,1,True,True,False,False
+Social Media,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Referral,1,True,True,True,True
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Email,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Social Media,1,True,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,True,True,True,True
+Referral,1,False,False,False,False
+Referral,1,True,False,False,False
+Paid Search,1,True,True,False,False
+Email,1,True,False,False,False
+Referral,1,True,False,False,False
+Paid Search,1,True,True,False,False
+Referral,1,False,False,False,False
+Paid Search,1,True,True,False,False
+Referral,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,True,True,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Organic Search,1,True,False,False,False
+Paid Search,1,True,True,False,False
+Paid Search,1,True,True,True,True
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Referral,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,True,False,False,False
+Email,1,True,True,True,False
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Organic Search,1,True,True,True,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Social Media,1,True,False,False,False
+Paid Search,1,True,True,True,True
+Social Media,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Social Media,1,False,False,False,False
+Referral,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,True,True,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,True,True,True
+Email,1,False,False,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Email,1,True,True,True,True
+Paid Search,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,True,True,True,True
+Email,1,False,False,False,False
+Email,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,True,False,False
+Organic Search,1,True,True,True,True
+Organic Search,1,True,False,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,True,True,False,False
+Referral,1,True,True,True,True
+Email,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,True,True,True,True
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,False,False,False,False
+Social Media,1,True,True,False,False
+Organic Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Referral,1,True,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,True,True,False,False
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Email,1,True,False,False,False
+Social Media,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Email,1,True,False,False,False
+Referral,1,True,True,False,False
+Email,1,True,True,False,False
+Paid Search,1,True,True,True,True
+Referral,1,False,False,False,False
+Referral,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,True,True,True
+Email,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Social Media,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Social Media,1,False,False,False,False
+Social Media,1,True,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Email,1,True,False,False,False
+Email,1,False,False,False,False
+Email,1,True,True,False,False
+Paid Search,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,True,True,False
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Referral,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Referral,1,False,False,False,False
+Paid Search,1,True,True,False,False
+Email,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,True,True,True
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,True,True,True,False
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Social Media,1,True,True,True,True
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,True,True,False,False
+Email,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Email,1,True,True,True,False
+Referral,1,False,False,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,True,True,False,False
+Organic Search,1,True,True,False,False
+Organic Search,1,True,True,False,False
+Organic Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,True,True,True,True
+Organic Search,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Organic Search,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,True,False,False
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,True,True,True,False
+Social Media,1,False,False,False,False
+Social Media,1,True,False,False,False
+Referral,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,True,True,True,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Organic Search,1,True,False,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Referral,1,False,False,False,False
+Email,1,True,True,True,True
+Email,1,True,True,False,False
+Organic Search,1,True,False,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Email,1,False,False,False,False
+Referral,1,False,False,False,False
+Referral,1,True,False,False,False
+Paid Search,1,True,True,False,False
+Social Media,1,True,True,True,True
+Email,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Paid Search,1,True,True,True,True
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,False,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Email,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Referral,1,True,False,False,False
+Social Media,1,False,False,False,False
+Email,1,False,False,False,False
+Referral,1,False,False,False,False
+Social Media,1,False,False,False,False
+Referral,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,True,False,False,False
+Email,1,True,True,True,True
+Email,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Referral,1,False,False,False,False
+Social Media,1,False,False,False,False
+Email,1,True,False,False,False
+Social Media,1,True,False,False,False
+Social Media,1,False,False,False,False
+Referral,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,True,True,True,False
+Email,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Organic Search,1,True,False,False,False
+Email,1,False,False,False,False
+Referral,1,True,False,False,False
+Social Media,1,True,True,True,True
+Organic Search,1,True,True,False,False
+Social Media,1,False,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Referral,1,True,True,False,False
+Social Media,1,False,False,False,False
+Email,1,True,True,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Referral,1,True,True,True,True
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Email,1,True,True,False,False
+Referral,1,False,False,False,False
+Email,1,True,True,False,False
+Organic Search,1,True,True,False,False
+Referral,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,False,False,False,False
+Referral,1,False,False,False,False
+Referral,1,False,False,False,False
+Referral,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,True,True,True,True
+Email,1,False,False,False,False
+Social Media,1,False,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Paid Search,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Social Media,1,True,False,False,False
+Email,1,False,False,False,False
+Email,1,True,False,False,False
+Email,1,True,True,False,False
+Paid Search,1,True,True,False,False
+Email,1,True,True,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,True,True,True,True
+Email,1,False,False,False,False
+Referral,1,True,False,False,False
+Organic Search,1,True,True,False,False
+Referral,1,True,False,False,False
+Paid Search,1,True,True,False,False
+Email,1,False,False,False,False
+Email,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Email,1,True,True,False,False
+Paid Search,1,True,True,True,True
+Social Media,1,False,False,False,False
+Email,1,False,False,False,False
+Social Media,1,True,True,False,False
+Email,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,True,True,False
+Organic Search,1,True,True,True,False
+Organic Search,1,True,False,False,False
+Social Media,1,False,False,False,False
+Referral,1,True,True,True,False
+Referral,1,False,False,False,False
+Organic Search,1,True,True,True,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Social Media,1,True,False,False,False
+Email,1,True,False,False,False
+Organic Search,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Email,1,False,False,False,False
+Email,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Referral,1,False,False,False,False
+Email,1,False,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,True,True,True,True
+Paid Search,1,True,True,True,True
+Social Media,1,True,True,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Email,1,False,False,False,False
+Social Media,1,False,False,False,False
+Email,1,False,False,False,False
+Social Media,1,False,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Social Media,1,True,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Email,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,False,False,False
+Organic Search,1,True,True,False,False
+Referral,1,True,False,False,False
+Email,1,True,True,False,False
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Email,1,False,False,False,False
+Email,1,False,False,False,False
+Social Media,1,False,False,False,False
+Social Media,1,False,False,False,False
+Email,1,False,False,False,False
+Email,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,True,True,True,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,True,True,True
+Email,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Referral,1,True,True,True,True
+Organic Search,1,True,True,True,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Referral,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Social Media,1,True,False,False,False
+Organic Search,1,True,True,False,False
+Social Media,1,True,True,True,True
+Organic Search,1,False,False,False,False
+Social Media,1,True,False,False,False
+Organic Search,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Social Media,1,False,False,False,False
+Social Media,1,False,False,False,False
+Referral,1,True,False,False,False
+Social Media,1,True,False,False,False
+Organic Search,1,True,True,True,True
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,True,True,True
+Paid Search,1,True,True,True,True
+Organic Search,1,False,False,False,False
+Email,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Referral,1,True,True,True,True
+Referral,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Email,1,True,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,True,True,True
+Social Media,1,True,True,False,False
+Social Media,1,False,False,False,False
+Email,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Email,1,False,False,False,False
+Referral,1,False,False,False,False
+Email,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Social Media,1,False,False,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Email,1,True,True,True,False
+Email,1,False,False,False,False
+Paid Search,1,True,True,False,False
+Email,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Referral,1,True,True,False,False
+Email,1,True,True,True,True
+Organic Search,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,True,True,True,False
+Email,1,False,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Email,1,False,False,False,False
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,True,True,True
+Social Media,1,True,True,True,True
+Email,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,True,True,True
+Organic Search,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Email,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,True,True,False,False
+Social Media,1,True,True,True,True
+Organic Search,1,True,False,False,False
+Referral,1,False,False,False,False
+Paid Search,1,True,True,False,False
+Social Media,1,True,True,False,False
+Paid Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Email,1,False,False,False,False
+Email,1,True,True,True,False
+Referral,1,False,False,False,False
+Email,1,True,True,False,False
+Social Media,1,False,False,False,False
+Referral,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Organic Search,1,True,True,True,True
+Referral,1,False,False,False,False
+Social Media,1,True,True,False,False
+Email,1,False,False,False,False
+Email,1,True,False,False,False
+Social Media,1,False,False,False,False
+Email,1,True,True,True,False
+Email,1,True,True,False,False
+Email,1,False,False,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Referral,1,True,True,False,False
+Referral,1,False,False,False,False
+Email,1,True,False,False,False
+Email,1,False,False,False,False
+Referral,1,True,False,False,False
+Email,1,True,False,False,False
+Referral,1,False,False,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,True,True,True,True
+Referral,1,True,False,False,False
+Referral,1,True,False,False,False
+Referral,1,False,False,False,False
+Email,1,True,False,False,False
+Organic Search,1,True,True,False,False
+Email,1,True,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,False,False,False,False
+Referral,1,False,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Paid Search,1,True,False,False,False
+Organic Search,1,True,False,False,False
+Organic Search,1,True,True,True,True
+Referral,1,False,False,False,False
+Email,1,True,True,False,False
+Organic Search,1,False,False,False,False
+Social Media,1,True,True,False,False
+Referral,1,False,False,False,False
+Social Media,1,False,False,False,False
+Email,1,True,True,True,False
+Email,1,False,False,False,False
+Social Media,1,True,False,False,False
+Paid Search,1,True,True,True,True
+Referral,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,True,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Referral,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,True,True,False
+Referral,1,True,True,True,False
+Paid Search,1,True,False,False,False
+Referral,1,False,False,False,False
+Referral,1,False,False,False,False
+Social Media,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Email,1,False,False,False,False
+Paid Search,1,False,False,False,False
+Organic Search,1,True,False,False,False
+Social Media,1,False,False,False,False
+Organic Search,1,False,False,False,False
+Email,1,False,False,False,False
+Referral,1,True,False,False,False
+Paid Search,1,False,False,False,False
